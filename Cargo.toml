@@ -1,0 +1,8 @@
+[package]
+name = "kde_renamer"
+version = "1.0.0"
+edition = "2024"
+description = "A simple open-source CLI utility for light poking fun at KDE program naming (Konsole, Kmail, Kwrite, Kfind, Kcalc, Kwrite, etc.). Enter any word to see its name in KDE style. Created purely for fun, the author did not mean to offend or anger anyone"
+
+[dependencies]
+colored = "3.1.1"
